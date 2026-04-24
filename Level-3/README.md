@@ -21,3 +21,4 @@ A quiz can contain any number of questions from 0 to 100.
 ## Note
 
 Due to the way that that default arguments are stored in Python, you should not use mutable default arguments in your function signature. This means that **you should not use `[]` or `{}` as default arguments** in your functions as **this will break the tests.**
+.
